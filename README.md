@@ -39,9 +39,8 @@ O sistema é modelado com as seguintes classes:
 
 ## 4. Diagrama UML Simplificado
 
-(Aqui você pode inserir a imagem do seu diagrama UML, ex: `![Diagrama UML](caminho/para/imagem.png)`)
-
 **Descrição Textual do Diagrama:**
 * A classe `Biblioteca` tem uma relação de agregação com as classes `Livro`, `Autor` e `Usuario` (uma biblioteca "tem" muitos livros, autores e usuários).
 * A classe `Livro` tem uma associação com a classe `Autor` (um livro "tem um" autor).
 * As classes `UsuarioAluno` e `UsuarioProfessor` têm uma relação de herança com a classe `Usuario` (um aluno "é um" tipo de usuário).
+
